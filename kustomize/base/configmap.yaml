@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: news-api-config
+  namespace: news-api
+data:
+  APP_NAME: "news-api"
+  ENVIRONMENT: "dev"
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"
