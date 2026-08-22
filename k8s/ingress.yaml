@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: news-api
+  namespace: news-api
+
+spec:
+  ingressClassName: nginx
+
+  rules:
+    - host: news-api.local
+
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+
+            backend:
+              service:
+                name: news-api
+                port:
+                  number: 80
